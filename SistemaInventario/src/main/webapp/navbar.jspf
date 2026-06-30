@@ -1,0 +1,35 @@
+<%@ page contentType="text/html;charset=UTF-8" language="java" %>
+<%@ taglib prefix="c" uri="jakarta.tags.core" %>
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm sticky-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="${pageContext.request.contextPath}/index.jsp">
+            <i class="bi bi-box-seam-fill me-2"></i>SistemaInventario
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain"
+                aria-controls="navMain" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMain">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                    <a class="nav-link" href="${pageContext.request.contextPath}/index.jsp">
+                        <i class="bi bi-house-fill me-1"></i>Inicio
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="${pageContext.request.contextPath}/productos?accion=listar">
+                        <i class="bi bi-list-ul me-1"></i>Productos
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="${pageContext.request.contextPath}/productos?accion=registro">
+                        <i class="bi bi-plus-circle-fill me-1"></i>Registrar
+                    </a>
+                </li>
+            </ul>
+            <span class="navbar-text text-white-50 small">
+                <i class="bi bi-database-fill-check me-1"></i>JDBC + MySQL
+            </span>
+        </div>
+    </div>
+</nav>
